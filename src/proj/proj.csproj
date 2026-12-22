@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>SSPicTool_v5.0</AssemblyName>
+    <RootNamespace>PicHover</RootNamespace>
+    <LangVersion>7.3</LangVersion>
+    <ApplicationIcon>../icon/app_transparent.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Main.cs" />
+    <Compile Include="../InsertForm.cs" />
+    <Compile Include="../InsertEngine.cs" />
+    <Compile Include="../Lang.cs" />
+    <Reference Include="System.IO.Compression" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+</Project>
